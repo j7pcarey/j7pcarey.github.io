@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成年人男女永不封禁_成人社交自由平台_成年男女长期陪伴社区</title>
+<meta name="description" content="成年人男女永不封禁社区，为成年男女提供真实资料、兴趣交友、长期陪伴与隐私守护，开放交流，安心相遇。">
+<link rel="canonical" href="https://www.example.com/">
+<meta name="theme-color" content="#2b3a67">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成年人男女永不封禁",
+  "url": "https://www.example.com/",
+  "description": "成年人男女永不封禁社区，为成年男女提供真实资料、兴趣交友、长期陪伴与隐私守护，开放交流，安心相遇。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#e4572e;
+  --brand-soft:#eef1fa;
+  --ink:#1d2233;
+  --ink-2:#4a5169;
+  --line:#d9deee;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --warn:#b23a48;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(29,34,51,.08);
+  --shadow-hover:0 14px 34px rgba(29,34,51,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(44px,5vw,80px) 0}
+.section-head{max-width:820px;margin-bottom:1.6em}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);
+  font-weight:700;margin-bottom:.4em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2);margin:0}
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,248,252,.92);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.05rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:900;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;font-size:.93rem;
+  color:var(--ink-2);font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.nav a.active{color:var(--brand);background:var(--brand-soft)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.42rem .7rem;color:var(--brand);font-weight:700;
+}
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 88% -10%,rgba(228,87,46,.16),transparent 60%),
+    radial-gradient(760px 420px at 6% 108%,rgba(43,58,103,.2),transparent 62%),
+    linear-gradient(180deg,#ffffff, #f2f4fb);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(40px,6vw,86px) 0;
+}
+.hero h1{color:var(--brand)}
+.hero h1 span{color:var(--brand-2)}
+.hero .lead{color:var(--ink-2);font-size:1.03rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 1.1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,58,103,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#22305a;transform:translateY(-2px);box-shadow:0 12px 26px rgba(43,58,103,.34);outline:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);transform:translateY(-2px);outline:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand)}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--ink-2);background:#fff}
+/* 卡片通用 */
+.card-grid{display:grid;gap:clamp(16px,1.6vw,24px)}
+.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c6cfe8}
+.card h3{color:var(--brand);margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card .badge{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.5px;
+  background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:.18rem .62rem;margin-bottom:.6rem;
+}
+/* 搜索筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.62rem .85rem;border:1px solid var(--line);
+  border-radius:10px;background:#fbfcff;color:var(--ink);font-size:.93rem;
+}
+.filter-bar input[type=search]:focus{outline:2px solid rgba(43,58,103,.35);border-color:var(--brand)}
+.tag-group{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .85rem;font-size:.85rem;font-weight:600;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{width:100%;font-size:.82rem;color:var(--ink-2);margin:.1rem 0 0}
+/* 人物卡 */
+.person-card{padding:0;overflow:hidden}
+.person-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.person-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.person-meta{font-size:.8rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.person-meta .dot{width:6px;height:6px;border-radius:50%;background:var(--brand-2)}
+.person-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  border-radius:9px;padding:.42rem .5rem;font-size:.84rem;font-weight:700;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.liked{background:#fdeee9;border-color:var(--brand-2);color:var(--brand-2)}
+.act-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+/* 资讯 */
+.article-list{display:grid;gap:1.2rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;transition:box-shadow .2s,transform .2s;
+}
+.article:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.article header{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:.5rem}
+.article time,.article .author{font-size:.8rem;color:var(--ink-2)}
+.article .author{color:var(--brand);font-weight:700}
+.article p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem}
+.article-tools{display:flex;flex-wrap:wrap;gap:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);border-radius:8px;
+  padding:.3rem .7rem;font-size:.82rem;font-weight:700;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:#bcc7e6;box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand-2);font-weight:800;transition:transform .2s;flex:0 0 auto;
+}
+details.faq[open] summary::after{content:"−"}
+details.faq .faq-body{padding:0 0 .95rem;color:var(--ink-2);font-size:.93rem}
+/* 页脚 */
+.site-footer{
+  background:#1e2747;color:#c9d2ea;padding:clamp(38px,4vw,58px) 0 26px;margin-top:10px;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#a9b6d8;transition:color .18s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;outline:none}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#93a1c6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+/* 悬浮工具 */
+.float-tools{
+  position:fixed;right:clamp(12px,2vw,26px);bottom:clamp(14px,3vw,30px);
+  display:grid;gap:.5rem;z-index:70;
+}
+.float-tools button{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;
+  box-shadow:var(--shadow);color:var(--brand);font-weight:800;font-size:.78rem;
+  display:grid;place-items:center;transition:all .18s;
+}
+.float-tools button:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);color:var(--brand-2)}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:80px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.1rem;border-radius:11px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(43,58,103,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,45,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1rem;z-index:100;opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal-mask.open{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.45rem;
+  box-shadow:0 24px 60px rgba(20,26,45,.35);transform:translateY(12px);transition:transform .22s;
+  max-height:86vh;overflow:auto;
+}
+.modal-mask.open .modal{transform:translateY(0)}
+.modal h3{color:var(--brand)}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand);
+  border-radius:9px;width:32px;height:32px;font-weight:800;
+}
+/* 高亮块 */
+.quote{
+  border-left:4px solid var(--brand-2);background:#fff;border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;color:var(--ink-2);box-shadow:var(--shadow);margin:1.2rem 0;
+}
+/* 统计条 */
+.metrics{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.metrics div{background:#fff;padding:1.2rem;text-align:center}
+.metrics strong{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand)}
+.metrics span{font-size:.84rem;color:var(--ink-2)}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cols-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;padding:.55rem 0}
+  .nav-toggle{display:block}
+  .nav{
+    width:100%;margin-left:0;max-height:0;overflow:hidden;
+    transition:max-height .28s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.4rem 0 .8rem;gap:.15rem}
+  .nav a{padding:.62rem .8rem;border-radius:10px}
+  .cols-3,.cols-2,.cols-4{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem 1.6rem}
+  .float-tools{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="成年人男女永不封禁 首页">
+      <span class="mark" aria-hidden="true">永</span>成年人男女永不封禁
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">社区定位</a></li>
+        <li><a href="#people">成员画像</a></li>
+        <li><a href="#scenes">相处场景</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="section-head kicker" style="margin-bottom:.6em">成年男女长期陪伴社区</span>
+        <h1 id="heroTitle">成年人男女<span>永不封禁</span>的真诚交流空间</h1>
+        <p class="lead">
+          「成年人男女永不封禁」面向年满十八周岁的成年男女，提供真实资料展示、兴趣分组、长期陪伴与私密守护。这里不靠夸张标签吸引眼球，而以稳定规则、清晰边界和可核验的资料，让每一次相遇都建立在自愿、平等与尊重之上。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#people">查看成员画像</a>
+          <a class="btn btn-ghost" href="#join">了解加入方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>86.4%</strong><span>资料完成度</span></div>
+          <div><strong>12.6 万</strong><span>实名核验成员</span></div>
+          <div><strong>24 小时</strong><span>人工值守响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=70"
+             alt="成年男女在明亮的共享空间里围坐交谈，展示成年人男女永不封禁社区的线下交流场景"
+             loading="eager" width="1200" height="900">
+        <figcaption>真实线下交流：成年男女在公开场景中自然相识，沟通从容，边界清晰。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区定位</span>
+        <h2 id="aboutTitle">为什么成年人男女需要一个更稳定的交流环境</h2>
+        <p>
+          成年人男女的日常社交往往被工作节奏切碎，线上平台又容易因为信息失真、规则摇摆而让人疲惫。「成年人男女永不封禁」把重点放在三件事：资料真实、规则稳定、边界清楚。
+        </p>
+      </div>
+
+      <div class="card-grid cols-3">
+        <article class="card">
+          <span class="badge">资料真实</span>
+          <h3>资料可核验，减少试探成本</h3>
+          <p>成员完成基础身份核验后，才可展示个人主页。年龄、所在城市、兴趣方向与陪伴诉求分栏呈现，成年男女在进入对话前就能判断是否匹配，不必反复猜测对方属于什么类型的人。</p>
+        </article>
+        <article class="card">
+          <span class="badge">规则稳定</span>
+          <h3>规则公开，处理有据可循</h3>
+          <p>社区将内容规范、隐私条款与处理流程集中公示，处理结论保留依据和时间线。成年人男女在这个环境里发言，能够预判自己行为的后果，也能在争议出现时找到清晰的申诉入口。</p>
+        </article>
+        <article class="card">
+          <span class="badge">边界清楚</span>
+          <h3>尊重边界，长期关系更轻松</h3>
+          <p>成员可自主设置可见范围、对话频率与联系时段。成年男女不必勉强自己随时在线，也不会因为拒绝某类邀约而担心被反复打扰，长期陪伴因此变得更可持续。</p>
+        </article>
+      </div>
+
+      <div class="metrics" style="margin-top:clamp(20px,3vw,34px)">
+        <div><strong>18+</strong><span>仅限成年男女参与</span></div>
+        <div><strong>4 级</strong><span>隐私可见范围设置</span></div>
+        <div><strong>96.2%</strong><span>举报首响在 30 分钟内</span></div>
+        <div><strong>7 天</strong><span>新成员冷静期机制</span></div>
+      </div>
+
+      <div class="quote">
+        <p>
+          我们相信，成年男女之间的长久连接不来自密集打扰，而来自彼此确认过的可信信息、清晰表达的意愿，以及随时可以退出的自由度。社区把这三项做成默认配置，而不是额外申请的权益。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">成员画像</span>
+        <h2 id="peopleTitle">成年男女永不封禁 · 成员画像与陪伴偏好</h2>
+        <p>
+          下面展示的是社区内不同生活节奏的成年男女，你可以用关键词搜索，或按标签筛选，快速找到与自己作息、兴趣相近的成员类型。
+        </p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="peopleSearch" style="position:absolute;left:-9999px">搜索成年男女成员画像</label>
+        <input id="peopleSearch" type="search" placeholder="搜索城市、兴趣或陪伴方式，例如：阅读 / 夜跑 / 长期陪伴" autocomplete="off">
+        <div class="tag-group" id="tagGroup" role="group" aria-label="标签筛选">
+          <button class="tag-btn" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-tag="长期陪伴" aria-pressed="false">长期陪伴</button>
+          <button class="tag-btn" type="button" data-tag="轻社交" aria-pressed="false">轻社交</button>
+          <button class="tag-btn" type="button" data-tag="兴趣结伴" aria-pressed="false">兴趣结伴</button>
+          <button class="tag-btn" type="button" data-tag="慢热型" aria-pressed="false">慢热型</button>
+        </div>
+        <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部成员类型，共 8 组。</p>
+      </div>
+
+      <div class="card-grid cols-4" id="peopleGrid">
+
+        <article class="person-card card" data-tags="长期陪伴 慢热型" data-text="林知远 杭州 建筑设计 长期陪伴 夜间阅读 慢热型">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70"
+               alt="从事建筑设计的成年男性林知远，代表成年人男女永不封禁社区中的长期陪伴型成员" loading="lazy" width="800" height="600">
+          <div class="person-body">
+            <h3>林知远 · 杭州</h3>
+            <p class="person-meta"><span>建筑设计</span><span class="dot" aria-hidden="true"></span><span>慢热型</span></p>
+            <p>偏好低干扰的长期对话，常在夜间整理阅读笔记。希望对方能接受不固定回复时间，把关系慢慢聊熟。</p>
+            <div class="person-actions">
+              <button class="act-btn like" type="button" data-count="128" aria-label="为林知远点赞">♡ <span class="num">128</span></button>
+              <button class="act-btn save" type="button" aria-label="收藏林知远">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card card" data-tags="兴趣结伴 轻社交" data-text="苏梨 成都 城市夜跑 兴趣结伴 摄影 轻社交 成年女性">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70"
+               alt="热爱城市夜跑的成年女性苏梨，展示成年人男女永不封禁社区的兴趣结伴成员形象" loading="lazy" width="800" height="600">
+          <div class="person-body">
+            <h3>苏梨 · 成都</h3>
+            <p class="person-meta"><span>城市夜跑</span><span class="dot" aria-hidden="true"></span><span>兴趣结伴</span></p>
+            <p>每周三次夜跑，周末拍街头光影。欢迎同城成年男女结伴运动，聊天话题从配速延伸到生活节奏。</p>
+            <div class="person-actions">
+              <button class="act-btn like" type="button" data-count="214" aria-label="为苏梨点赞">♡ <span class="num">214</span></button>
+              <button class="act-btn save" type="button" aria-label="收藏苏梨">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card card" data-tags="长期陪伴 轻社交" data-text="周砚 上海 产品运营 长期陪伴 咖啡 轻社交">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70"
+               alt="从事产品运营的成年男性周砚，代表成年人男女永不封禁社区中的轻社交成员类型" loading="lazy" width="800" height="600">
+          <div class="person-body">
+            <h3>周砚 · 上海</h3>
+            <p class="person-meta"><span>产品运营</span><span class="dot" aria-hidden="true"></span><span>轻社交</span></p>
+            <p>习惯把手冲咖啡当作一天的收尾。不追求高频聊天，更看重稳定的问候与偶尔深入的谈话。</p>
+            <div class="person-actions">
+              <button class="act-btn like" type="button" data-count="97" aria-label="为周砚点赞">♡ <span class="num">97</span></button>
+              <button class="act-btn save" type="button" aria-label="收藏周砚">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card card" data-tags="兴趣结伴 慢热型" data-text="陈予安 南京 博物馆讲解 兴趣结伴 慢热型 成年女性 历史">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70"
+               alt="担任博物馆讲解的成年女性陈予安，展示成年人男女永不封禁社区的兴趣结伴成员" loading="lazy" width="800" height="600">
+          <div class="person-body">
+            <h3>陈予安 · 南京</h3>
+            <p class="person-meta"><span>博物馆讲解</span><span class="dot" aria-hidden="true"></span><span>慢热型</span></p>
+            <p>喜欢和历史相关的长话题，愿意带对方走一遍自己熟悉的展线。关系推进得慢，但表达直接。</p>
+            <div class="person-actions">
+              <button class="act-btn like" type="button" data-count="163" aria-label="为陈予安点赞">♡ <span class="num">163</span></button>
+              <button class="act-btn save" type="button" aria-label="收藏陈予安">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card card" data-tags="长期陪伴 兴趣结伴" data-text="顾亦舟 深圳 软装设计 长期陪伴 兴趣结伴 深夜散步">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70"
+               alt="从事软装设计的成年男性顾亦舟，代表成年人男女永不封禁社区中的长期陪伴成员" loading="lazy" width="800" height="600">
+          <div class="person-body">
+            <h3>顾亦舟 · 深圳</h3>
+            <p class="person-meta"><span>软装设计</span><span class="dot" aria-hidden="true"></span><span>长期陪伴</span></p>
+            <p>常常加班到很晚，习惯在关灯后的城市里走一段路。希望遇到同样作息的成年男女，彼此照应。</p>
+            <div class="person-actions">
+              <button class="act-btn like" type="button" data-count="141" aria-label="为顾亦舟点赞">♡ <span class="num">141</span></button>
+              <button class="act-btn save" type="button" aria-label="收藏顾亦舟">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card card" data-tags="轻社交 长期陪伴" data-text="许清晏 武汉 中学教师 轻社交 长期陪伴 成年女性 阅读">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=70"
+               alt="担任中学教师的成年女性许清晏，展示成年人男女永不封禁社区中的长期陪伴画像" loading="lazy" width="800" height="600">
+          <div class="person-body">
+            <h3>许清晏 · 武汉</h3>
+            <p class="person-meta"><span>中学教师</span><span class="dot" aria-hidden="true"></span><span>轻社交</span></p>
+            <p>学期内节奏规律，假期喜欢短途旅行。偏好礼貌而有分寸的交流，重视对方是否守时、是否认真倾听。</p>
+            <div class="person-actions">
+              <button class="act-btn like" type="button" data-count="188" aria-label="为许清晏点赞">♡ <span class="num">188</span></button>
+              <button class="act-btn save" type="button" aria-label="收藏许清晏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card card" data-tags="兴趣结伴 长期陪伴" data-text="孟景和 西安 独立书店店主 兴趣结伴 长期陪伴 成年男性 阅读">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70"
+               alt="经营独立书店的成年男性孟景和，展示成年人男女永不封禁社区的阅读结伴成员" loading="lazy" width="800" height="600">
+          <div class="person-body">
+            <h3>孟景和 · 西安</h3>
+            <p class="person-meta"><span>独立书店店主</span><span class="dot" aria-hidden="true"></span><span>兴趣结伴</span></p>
+            <p>书店每周有一次共读，欢迎成年男女交换书单。交流从书本开始，比从寒暄开始更自然。</p>
+            <div class="person-actions">
+              <button class="act-btn like" type="button" data-count="175" aria-label="为孟景和点赞">♡ <span class="num">175</span></button>
+              <button class="act-btn save" type="button" aria-label="收藏孟景和">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person-card card" data-tags="慢热型 轻社交" data-text="白露 青岛 海洋馆饲养员 慢热型 轻社交 成年女性 动物">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=70"
+               alt="担任海洋馆饲养员的成年女性白露，展示成年人男女永不封禁社区中的慢热型成员" loading="lazy" width="800" height="600">
+          <div class="person-body">
+            <h3>白露 · 青岛</h3>
+            <p class="person-meta"><span>海洋馆饲养员</span><span class="dot" aria-hidden="true"></span><span>慢热型</span></p>
+            <p>和动物打交道久了，习惯用观察代替追问。希望对方给足空间，不急于定义关系的名称。</p>
+            <div class="person-actions">
+              <button class="act-btn like" type="button" data-count="109" aria-label="为白露点赞">♡ <span class="num">109</span></button>
+              <button class="act-btn save" type="button" aria-label="收藏白露">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-note" id="emptyHint" style="display:none;margin-top:1rem;font-size:.9rem;color:var(--warn)">没有匹配的成员类型，请尝试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">相处场景</span>
+        <h2 id="scenesTitle">成年男女永不封禁 · 四类常见相处场景</h2>
+        <p>
+          不同的生活节奏，需要不同的连接方式。社区按照场景整理出四条主要路径，成年男女可以按需选择，也可以随时调整自己的参与强度。
+        </p>
+      </div>
+
+      <div class="card-grid cols-2">
+        <article class="card">
+          <h3>场景一：同城轻结伴</h3>
+          <p>适合希望从线下活动开始的成年男女。社区提供按城市、时间、活动类型筛选的结伴信息，参与者可查看对方的参与记录与守约评价。见面地点默认安排在公共场所，双方各自确认后才会生成行程。这种方式降低了初次见面的压力，也让关系有一个自然的观察期。</p>
+        </article>
+        <article class="card">
+          <h3>场景二：长期陪伴关系</h3>
+          <p>适合工作繁忙、希望有人稳定回应的成年男女。成员可以设定每日或每周的联系窗口，明确哪些时段方便交流、哪些话题暂不触及。长期陪伴并不要求高频互动，而强调可预期性——对方知道什么时候能收到回复，也知道什么时候应该安静。</p>
+        </article>
+        <article class="card">
+          <h3>场景三：兴趣共读与共学</h3>
+          <p>以书单、课程和创作计划为纽带，成年男女围绕同一主题持续交流几周甚至几个月。共同进度带来了天然的对话理由，也让关系建立在持续投入之上。社区为每组提供轻量的进度卡片，帮助成员记录讨论内容和下次约定。</p>
+        </article>
+        <article class="card">
+          <h3>场景四：情绪支持与倾听</h3>
+          <p>成年男女在压力较大的阶段，往往需要一个不评判的倾听对象。社区设立专门的倾听标签，成员需完成基础培训后才可参与。对话中不允许索取联系方式或转移为其他邀约，保障交流始终聚焦在情绪表达本身。</p>
+        </article>
+      </div>
+
+      <figure style="margin:clamp(24px,3vw,40px) 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=70"
+             alt="成年男女在午后露台上共同阅读与交谈，体现成年人男女永不封禁社区的兴趣共学场景"
+             loading="lazy" width="1400" height="800">
+        <figcaption style="padding:.75rem 1.1rem;font-size:.84rem;color:var(--ink-2)">共读与共学场景：成年男女以共同进度为纽带，关系推进自然而有节奏。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区动态</span>
+        <h2 id="newsTitle">成年男女永不封禁 · 近期动态与观察</h2>
+        <p>
+          这里记录社区内的规则更新、活动回顾与成员反馈。下方内容支持点赞与展开查看评论，欢迎成年男女留下自己的看法。
+        </p>
+      </div>
+
+      <div class="article-list" id="articleList">
+
+        <article class="article">
+          <header>
+            <span class="author">社区编辑部</span>
+            <time datetime="2026-12-01">2026年12月1日</time>
+            <span class="badge" style="margin:0;align-self:center">规则更新</span>
+          </header>
+          <h3>可见范围新增“仅同城可见”选项</h3>
+          <p>本轮更新后，成年男女可以在个人主页中把资料可见范围调整为“仅同城可见”。相比此前的公开与仅好友两种状态，新选项更适合希望把交流控制在一定地理范围内的成员。调整后，非同一城市的访问者将看不到主页主体内容，但仍可看到昵称与兴趣标签。</p>
+          <div class="article-tools">
+            <button class="mini-btn likeArt" type="button" data-count="86">♡ 点赞 <span class="num">86</span></button>
+            <button class="mini-btn cmt" type="button" data-cmt="0">评论 0</button>
+            <button class="mini-btn copy" type="button" data-link="https://www.example.com/#news">复制链接</button>
+          </div>
+          <div class="cmt-box" hidden style="margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)">
+            <p style="margin:0 0 .35rem">「同城里聊熟悉的街区，确实更容易约到活动，赞这个改动。」—— 来自杭州成员的反馈</p>
+            <p style="margin:0">「希望后续能支持按距离区间筛选，而不是只按城市。」—— 来自南京成员的反馈</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <header>
+            <span class="author">活动组 · 苏梨</span>
+            <time datetime="2026-11-28">2026年11月28日</time>
+            <span class="badge" style="margin:0;align-self:center">活动回顾</span>
+          </header>
+          <h3>成都夜跑结伴营第三期结束，参与确认率 91%</h3>
+          <p>第三期夜跑结伴营共有 60 位成年男女报名，最终到场 55 人。活动采用两人一组、全程公开路线的形式，结束后由双方分别提交参与确认。91% 的确认率高于往期，主要原因是新增了出发前的路线与配速说明页，让双方在见面之前就完成了预期校准。</p>
+          <div class="article-tools">
+            <button class="mini-btn likeArt" type="button" data-count="54">♡ 点赞 <span class="num">54</span></button>
+            <button class="mini-btn cmt" type="button" data-cmt="0">评论 0</button>
+            <button class="mini-btn copy" type="button" data-link="https://www.example.com/#news">复制链接</button>
+          </div>
+          <div class="cmt-box" hidden style="margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)">
+            <p style="margin:0">「配速写清楚之后真的轻松很多，不用小心翼翼试探对方底线。」—— 参与成员反馈</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <header>
+            <span class="author">内容安全组</span>
+            <time datetime="2026-11-22">2026年11月22日</time>
+            <span class="badge" style="margin:0;align-self:center">安全说明</span>
+          </header>
+          <h3>关于“冷静期”机制的说明与常见误解</h3>
+          <p>新成员加入后的 7 天内，每日可主动发起的对话数量设有上限，这一机制被称为冷静期。它的目的不是限制交流，而是帮助成年男女在信息尚不充分时保持节奏。冷静期内仍可正常回复他人消息，也可浏览全部公开内容。需要注意的是，冷静期不影响资料发布与兴趣小组参与。</p>
+          <div class="article-tools">
+            <button class="mini-btn likeArt" type="button" data-count="73">♡ 点赞 <span class="num">73</span></button>
+            <button class="mini-btn cmt" type="button" data-cmt="0">评论 0</button>
+            <button class="mini-btn copy" type="button" data-link="https://www.example.com/#news">复制链接</button>
+          </div>
+          <div class="cmt-box" hidden style="margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)">
+            <p style="margin:0">「一开始觉得麻烦，后来发现确实少了很多冲动打招呼。」—— 来自深圳成员的反馈</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <header>
+            <span class="author">共读小组 · 孟景和</span>
+            <time datetime="2026-11-15">2026年11月15日</time>
+            <span class="badge" style="margin:0;align-self:center">兴趣小组</span>
+          </header>
+          <h3>独立书店共读计划开放冬季书目申请</h3>
+          <p>西安、武汉、青岛三地的独立书店共读小组将同步开启冬季书目申请。每个小组以 6 至 8 人为限，持续六周，每周一次线下讨论与每周两次线上进度更新。参与成员需自选一本与当期主题相关的书目，并在开组前提交三百字以内的阅读动机说明，供其他人提前了解。</p>
+          <div class="article-tools">
+            <button class="mini-btn likeArt" type="button" data-count="41">♡ 点赞 <span class="num">41</span></button>
+            <button class="mini-btn cmt" type="button" data-cmt="0">评论 0</button>
+            <button class="mini-btn copy" type="button" data-link="https://www.example.com/#news">复制链接</button>
+          </div>
+          <div class="cmt-box" hidden style="margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)">
+            <p style="margin:0">「先提交动机说明这个设计很好，筛掉了很多气氛组。」—— 来自武汉成员的反馈</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">成年人男女永不封禁 · 常见问题解答</h2>
+        <p>以下问题来自成员的集中反馈，涵盖身份核验、隐私设置与关系边界等方面。</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>社区为什么只允许成年男女参与？</summary>
+          <div class="faq-body">
+            社区的内容、活动与陪伴机制均以成年人之间的自愿交流为前提。年龄核验是参与的第一步，未能通过核验的用户无法发布资料或发起对话。这一设定不是门槛，而是保护：成年男女在清晰的边界内交流，才更有条件保持长期关系。
+          </div>
+        </details>
+        <details class="faq">
+          <summary>资料核验需要提供哪些信息？</summary>
+          <div class="faq-body">
+            基础核验只需要年满十八周岁的证明与一个可接收验证码的联系方式。核验信息仅用于身份确认，不会展示在主页，也不会提供给其他成员。完成核验后，成员可以自行选择是否补充职业、兴趣与所在城市等展示项。
+          </div>
+        </details>
+        <details class="faq">
+          <summary>如果对方反复打扰，如何处理？</summary>
+          <div class="faq-body">
+            成员可在对话页面直接设置免打扰或拉黑，系统会同步屏蔽对方的全部联系路径。同时可在举报入口提交说明，内容安全组会在 30 分钟内首次响应，并给出处理结论与依据。处理记录对用户可见，成年人男女不必担心问题被搁置。
+          </div>
+        </details>
+        <details class="faq">
+          <summary>长期陪伴关系是否必须实名？</summary>
+          <div class="faq-body">
+            基础核验为必需项，展示层面则鼓励如实填写。长期陪伴场景中，成员通常会主动告知对方自己的作息、所在城市与可接受的交流频率。这些信息比姓名更有助于关系稳定，社区也提供了相应的信息卡片，方便成年男女在开始对话前完成预期对齐。
+          </div>
+        </details>
+        <details class="faq">
+          <summary>社区如何处理线下活动的安全问题？</summary>
+          <div class="faq-body">
+            所有线下结伴默认在公共场所进行，出发前双方需确认路线与时间。活动过程中可通过行程卡片共享状态，超时未确认时系统会提醒紧急联系人。参与者可随时结束行程，完成后双方分别提交确认，未确认的记录不会进入下一期参与名单。
+          </div>
+        </details>
+        <details class="faq">
+          <summary>我能否只参与讨论、不主动发起对话？</summary>
+          <div class="faq-body">
+            可以。社区支持仅在兴趣小组中参与讨论的成员，这类成员的主页会显示“仅参与小组交流”标识。成年男女可以根据阶段需求调整自己的参与方式，也可以随时关闭主动邀请功能，只保留被动回复权限。
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">加入方式</span>
+        <h2 id="joinTitle">成年男女永不封禁 · 三步开始你的稳定连接</h2>
+        <p>从核验到资料发布，全流程大约需要八分钟。过程中你可以随时暂停，已填写的内容会被保留。</p>
+      </div>
+
+      <div class="card-grid cols-3">
+        <article class="card">
+          <span class="badge">第一步</span>
+          <h3>完成年龄与联系方式核验</h3>
+          <p>提交年满十八周岁的证明与联系方式，系统完成核验后开放资料填写。此步骤只确认年龄与有效性，不收集与交流无关的个人信息。核验结果仅保留于账号安全模块，其他成员不可见。</p>
+        </article>
+        <article class="card">
+          <span class="badge">第二步</span>
+          <h3>设置可见范围与联系窗口</h3>
+          <p>选择主页可见范围、可接受的联系时段与不希望讨论的话题。成年男女可以把自己方便的交流节奏写在资料卡上，让对方在开口之前就知道何时回应更合适，减少无效试探。</p>
+        </article>
+        <article class="card">
+          <span class="badge">第三步</span>
+          <h3>加入小组与结伴场景</h3>
+          <p>从同城轻结伴、长期陪伴、兴趣共学与情绪倾听四类场景中选择入口。每个入口都有明确的行为提示与退出方式，成员可以按自己的节奏参与，也随时可以安静地离开，不影响他人。</p>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:clamp(22px,3vw,36px)">
+        <p>
+          成年人男女关系的质量，很大程度取决于双方是否有清晰的预期与可退出的余地。社区把规则写进产品，把边界交给用户，让每一次相遇既有温度，也有分寸。
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>成年人男女永不封禁</h3>
+        <p style="color:#a9b6d8;font-size:.9rem;max-width:42ch">
+          为成年男女提供真实资料、兴趣分组、长期陪伴与隐私守护的交流社区。规则清晰，边界明确，尊重每一次自主选择。
+        </p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">社区定位</a></li>
+          <li><a href="#people">成员画像</a></li>
+          <li><a href="#scenes">相处场景</a></li>
+          <li><a href="#news">社区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>规则与帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入方式</a></li>
+          <li><a href="#news">安全说明</a></li>
+          <li><a href="#about">隐私可见范围</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成年人男女永不封禁 · 仅限年满十八周岁的成年男女参与</span>
+      <span>服务器与内容审核由人工与系统协同值守</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools" aria-label="页面快捷工具">
+  <button type="button" id="btnShare" aria-label="分享本页">分享</button>
+  <button type="button" id="btnTop" aria-label="回到页面顶部">顶部</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">分享成年人男女永不封禁</h3>
+    <p>你可以复制下面的页面链接，发送给信任的成年男女朋友。分享时请遵守自愿意愿，不勉强调侃或反复邀约。</p>
+    <p id="modalLinkBox" style="word-break:break-all;background:var(--brand-soft);color:var(--brand);padding:.7rem .85rem;border-radius:10px;font-size:.88rem">https://www.example.com/</p>
+    <button class="btn btn-primary" id="modalCopy" type="button" style="margin-top:.6rem">复制链接</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 成员画像搜索与标签筛选 */
+  var searchInput = document.getElementById('peopleSearch');
+  var tagGroup = document.getElementById('tagGroup');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#peopleGrid .person-card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function applyFilter() {
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + (card.textContent || '');
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var textOk = q === '' || text.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if (show) { visible++; }
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+    filterNote.textContent = '当前筛选条件：' + activeTag + (q ? ' + 关键词“' + searchInput.value.trim() + '”' : '') + '，匹配 ' + visible + ' 组。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagGroup.addEventListener('click', function (e) {
+    var btn = e.target.closest('.tag-btn');
+    if (!btn) { return; }
+    Array.prototype.forEach.call(tagGroup.querySelectorAll('.tag-btn'), function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  applyFilter();
+
+  /* 点赞与收藏（成员卡） */
+  document.querySelectorAll('#peopleGrid .act-btn.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      num.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('#peopleGrid .act-btn.save').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 文章点赞、评论展开、复制链接 */
+  document.querySelectorAll('.article').forEach(function (art) {
+    var likeBtn = art.querySelector('.likeArt');
+    var cmtBtn = art.querySelector('.cmt');
+    var copyBtn = art.querySelector('.copy');
+    var box = art.querySelector('.cmt-box');
+
+    if (likeBtn) {
+      likeBtn.addEventListener('click', function () {
+        var num = likeBtn.querySelector('.num');
+        var on = likeBtn.classList.toggle('on');
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+        num.textContent = on ? base + 1 : base;
+        toast(on ? '已点赞这篇动态' : '已取消点赞');
+      });
+    }
+    if (cmtBtn && box) {
+      cmtBtn.addEventListener('click', function () {
+        var open = box.hasAttribute('hidden');
+        if (open) { box.removeAttribute('hidden'); } else { box.setAttribute('hidden', ''); }
+        var n = box.querySelectorAll('p').length;
+        cmtBtn.textContent = (open ? '收起评论 ' + n : '评论 ' + n);
+        cmtBtn.classList.toggle('on', open);
+      });
+    }
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        var link = copyBtn.getAttribute('data-link');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(link).then(function () { toast('链接已复制到剪贴板'); }, function () { toast('复制失败，请手动复制'); });
+        } else {
+          toast('当前浏览器不支持自动复制，请手动复制链接');
+        }
+      });
+    }
+  });
+
+  /* 分享弹窗与复制 */
+  var mask = document.getElementById('modalMask');
+  var shareBtn = document.getElementById('btnShare');
+  var modalClose = document.getElementById('modalClose');
+  var modalCopy = document.getElementById('modalCopy');
+  var modalLinkBox = document.getElementById('modalLinkBox');
+
+  function openModal() {
+    mask.classList.add('open');
+    mask.setAttribute('aria-hidden', 'false');
+    modalClose.focus();
+  }
+  function closeModal() {
+    mask.classList.remove('open');
+    mask.setAttribute('aria-hidden', 'true');
+    shareBtn.focus();
+  }
+  shareBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function (e) { if (e.target === mask) { closeModal(); } });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && mask.classList.contains('open')) { closeModal(); }
+  });
+  modalCopy.addEventListener('click', function () {
+    var link = modalLinkBox.textContent.trim();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(link).then(function () { toast('分享链接已复制'); }, function () { toast('复制失败，请手动复制'); });
+    } else {
+      toast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('btnTop').addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航滚动高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function highlight() {
+    var pos = window.scrollY + 110;
+    var idx = 0;
+    sections.forEach(function (sec, i) {
+      if (sec && sec.offsetTop <= pos) { idx = i; }
+    });
+    navLinks.forEach(function (a, i) {
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', highlight, { passive: true });
+  highlight();
+})();
+</script>
+</body>
+</html>
